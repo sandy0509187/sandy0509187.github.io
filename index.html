@@ -3,7 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sandeep Singh - Lead SRE | Kubernetes Platform Architect</title>
+  <title>Sandeep Singh - Lead SRE / Platform Engineer | Kubernetes, GPU & LLM Infra, Observability</title>
+  <meta name="description" content="Lead SRE and Platform Engineer, 13 years. Kubernetes at 5,000+ clusters (Walmart), GPU/LLM platform (Grab), observability for ~500 services (Groupon). kubernetes-sigs contributor. Open to Staff/Principal SRE, Platform and DevOps roles.">
+  <meta property="og:title" content="Sandeep Singh - Lead SRE / Platform Engineer">
+  <meta property="og:description" content="Kubernetes at 5,000+ clusters, GPU/LLM infra, OpenTelemetry, $3.6M/yr cloud savings. Ex-Grab, Walmart.">
+  <meta property="og:type" content="profile">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;900&display=swap" rel="stylesheet">
   <style>
@@ -1019,10 +1023,10 @@
     <div class="hero-content">
       <div class="hero-text">
         <h1>Hi, I'm <span class="gradient-text">Sandeep Singh</span></h1>
-        <p class="subtitle">Lead Site Reliability Engineer</p>
+        <p class="subtitle">Lead SRE / Platform Engineer</p>
         <p class="tagline">
           <span class="typing-effect">Building resilient cloud-native platforms at scale</span><br>
-          Kubernetes • GitOps • Multi-Cloud Architecture • DevSecOps
+          Kubernetes • GPU &amp; LLM Infra • Observability • GitOps • kubernetes-sigs contributor
         </p>
         <div class="hero-buttons">
           <a href="#contact" class="btn btn-primary">
@@ -1040,7 +1044,7 @@
         <div class="hero-card">
           <div class="hero-stats">
             <div class="stat-item">
-              <h3>10+</h3>
+              <h3>13</h3>
               <p>Years Experience</p>
             </div>
             <div class="stat-item">
@@ -1048,12 +1052,12 @@
               <p>K8s Clusters</p>
             </div>
             <div class="stat-item">
-              <h3>30%</h3>
-              <p>Cost Savings</p>
+              <h3>$3.6M</h3>
+              <p>Yearly Cloud Savings</p>
             </div>
             <div class="stat-item">
-              <h3>100+</h3>
-              <p>Services Migrated</p>
+              <h3>~500</h3>
+              <p>Services Observed</p>
             </div>
           </div>
         </div>
@@ -1072,16 +1076,16 @@
       <div class="about-content">
         <div class="about-text">
           <p>
-            I'm a <strong>Lead Site Reliability Engineer</strong> with over 10 years of experience architecting and scaling cloud-native platforms across multi-region, multi-cloud environments.
+            I'm a <strong>Lead SRE and Platform Engineer</strong> with 13 years in production infrastructure. I've run Kubernetes at 5,000+ clusters at Walmart, a multi-region GPU and LLM platform at Grab, and now observability for ~500 services across the US and EU at Groupon.
           </p>
           <div class="highlight-box">
-            <strong>Current Focus:</strong> Building highly available Kubernetes platforms for Risk, Fraud Detection, and B2B infrastructure at <strong>Grab</strong>, serving millions of users across Southeast Asia.
+            <strong>Current Focus:</strong> Leading a team of 6 at <strong>Groupon</strong> that owns observability architecture, CI/CD and disaster recovery: OpenTelemetry across 400+ services and an AWS → GCP EU observability migration with zero customer-visible disruption.
           </div>
           <p>
-            I specialize in Infrastructure as Code, GitOps methodologies, and driving <strong>30%+ cost optimizations</strong> through intelligent autoscaling and resource management. My work spans across AWS, GCP, and Azure, managing 5000+ production Kubernetes clusters.
+            Results so far: <strong>$10K/day (~$3.6M/yr)</strong> saved at Walmart with the Cluster Proportional Autoscaler, a <strong>30% cloud spend cut</strong> at Grab, 107 services moved to GitOps on Argo CD, and ~62% of on-call toil deflected by a Slack on-call agent I built.
           </p>
           <p>
-            Beyond infrastructure, I'm passionate about observability, security compliance (PCI), and mentoring teams to adopt DevSecOps best practices.
+            I'm most useful where reliability, cost and AI meet: SLOs that mean something, observability that answers "why", and AI agents that propose fixes while humans keep the approve button. I contribute to <strong>kubernetes-sigs</strong> and write about SRE and agent reliability on <a href="https://medium.com/@sandeepblue15" target="_blank">Medium</a>.
           </p>
         </div>
         
@@ -1112,7 +1116,7 @@
             </div>
             <div class="feature-content">
               <h4>GitOps Advocate</h4>
-              <p>Implementing ArgoCD-based continuous delivery for 100+ microservices</p>
+              <p>Implementing Argo CD-based continuous delivery for 107 microservices</p>
             </div>
           </div>
           
@@ -1223,28 +1227,52 @@
       </div>
       
       <div class="timeline">
+        <!-- Groupon -->
+        <div class="timeline-item">
+          <div class="timeline-content">
+            <h3>Lead Platform Engineer (SRE &amp; Observability)</h3>
+            <div class="company">
+              <i class="fas fa-building"></i>
+              Groupon
+            </div>
+            <span class="period">July 2026 - Present</span>
+            <p class="description">
+              <strong>Leading a team of 6 that owns observability (metrics, logs, APM), CI/CD and operational excellence for ~500 services across the US and EU on GKE.</strong>
+            </p>
+            <ul>
+              <li>🌍 Leading the AWS → GCP EU observability migration: EU logging stack on GKE, Elasticsearch 7.17 → 8.12 (ECK) on Flux GitOps, zero customer-visible disruption</li>
+              <li>📡 Rolling out OpenTelemetry SDK instrumentation across 400+ Go, Java and Python services; hardened Grafana HA and Thanos Querier</li>
+              <li>🔍 Led the OpenObserve PoC to consolidate five observability tools, with dual-write ingestion (Kafka → Fluent Bit) alongside the live stack</li>
+              <li>💾 Run a 48-node tiered-disk Elasticsearch cluster; caught two silent data-loss defects (~1.9M docs/day) before cutover</li>
+              <li>🔄 Leading the Jenkins → GitHub Actions migration with AI agents and follow-the-sun handoffs</li>
+              <li>🤖 Built AI agents (Claude Code, MCP) that surface infra gaps, write upgrade rollback plans and check metric cardinality against live Thanos before merge</li>
+            </ul>
+          </div>
+        </div>
+
         <!-- Grab -->
         <div class="timeline-item">
           <div class="timeline-content">
-            <h3>Lead Site Reliability Engineer</h3>
+            <h3>Lead Site Reliability Engineer (AI/ML Infrastructure)</h3>
             <div class="company">
               <i class="fas fa-building"></i>
               Grab (GrabDefence Platform)
             </div>
-            <span class="period">June 2024 - Present</span>
+            <span class="period">June 2024 - June 2026</span>
             <p class="description">
-              <strong>Leading infrastructure for Risk, Fraud Detection, Driver/Passenger Safety, KYC, and B2B systems across Southeast Asia.</strong>
+              <strong>Led a team of 4–5 owning the multi-tenant AI/ML platform behind Risk, Fraud Detection, KYC and Driver/Passenger Safety across Southeast Asia.</strong>
             </p>
             <ul>
               <li>🚀 Architected multi-region Kubernetes on AWS EKS with Terraform IaC and Datadog observability</li>
-              <li>🔄 Built GitOps platform with ArgoCD, migrating 100+ microservices from legacy Jenkins pipelines</li>
+              <li>🔄 Built GitOps platform with Argo CD, migrating 107 microservices from legacy Jenkins pipelines</li>
+              <li>💬 Built a Slack on-call agent (Python, Claude Agent SDK, MCP) that deflected ~62% of repetitive on-call toil in 60 days</li>
               <li>⚡ Designed Locust-based synthetic stress tests for performance validation under peak traffic</li>
               <li>🤖 Implemented OpenFGA for fine-grained authorization in RAG-powered LLM systems</li>
               <li>🌐 Deployed Cilium CNI, solving IP exhaustion with advanced networking and security policies</li>
               <li>🎯 Enabled progressive delivery using Istio + Flagger for automated canary deployments</li>
               <li>💾 Designed BCDR strategy with cross-region failover and automated recovery</li>
-              <li>🧠 Built GPU-accelerated Kubernetes workloads with CUDA for ML model training at scale</li>
-              <li>💰 Achieved 30% cloud cost reduction through autoscaling, VPA, and spot instance adoption</li>
+              <li>🧠 Designed and operated GPU Kubernetes clusters (NVIDIA A100/H100) for ML training; hosted LLMs on vLLM</li>
+              <li>💰 Cut cloud spend 30% with VPA/HPA right-sizing, Karpenter and spot instances</li>
             </ul>
           </div>
         </div>
@@ -1262,7 +1290,7 @@
               <strong>Built and scaled Walmart Cloud Native Platform (WCNP) for global eCommerce infrastructure.</strong>
             </p>
             <ul>
-              <li>📊 Integrated Cluster Proportional Autoscaler, saving $10K daily in cloud costs</li>
+              <li>📊 Integrated the Cluster Proportional Autoscaler across 5,000+ clusters, saving $10K/day (~$3.6M/yr); adopted as the org-wide scaling standard</li>
               <li>🔧 Automated node bootstrapping and cluster lifecycle for 5000+ AKS and GKE clusters</li>
               <li>⚙️ Boosted developer productivity with self-service tooling and optimized CI/CD</li>
               <li>🛡️ Led PCI compliance initiatives for multi-tenant GKE environments</li>
@@ -1342,12 +1370,48 @@
       <div class="projects-grid">
         <div class="project-card">
           <div class="project-icon">
+            <i class="fab fa-github"></i>
+          </div>
+          <div class="project-content">
+            <h3>Upstream Kubernetes Contributions</h3>
+            <p>
+              Merged to kubernetes-sigs: a standard KV-cache utilization signal for vLLM and TensorRT-LLM in <a href="https://github.com/kubernetes-sigs/model-serving-signals/pull/90" target="_blank">model-serving-signals #90</a>, and a DRA fix in <a href="https://github.com/kubernetes-sigs/dra-example-driver/pull/317" target="_blank">dra-example-driver #317</a>.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Open Source</span>
+              <span class="tag">LLMOps</span>
+              <span class="tag">DRA</span>
+              <span class="tag">Go</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">
+            <i class="fas fa-robot"></i>
+          </div>
+          <div class="project-content">
+            <h3>Slack On-Call Agent</h3>
+            <p>
+              Built at Grab with Python, the Claude Agent SDK and MCP. It reviews MRs, triages Argo CD sync errors and provisions access behind approval gates with audit logging. Deflected ~62% of repetitive on-call toil in 60 days.
+            </p>
+            <div class="project-tags">
+              <span class="tag">AIOps</span>
+              <span class="tag">MCP</span>
+              <span class="tag">Python</span>
+              <span class="tag">On-call</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">
             <i class="fas fa-dharmachakra"></i>
           </div>
           <div class="project-content">
             <h3>Multi-Region K8s Platform</h3>
             <p>
-              Architected enterprise-grade Kubernetes platform across AWS, Azure, and GCP, managing 5000+ clusters with 99.99% uptime SLA. Implemented advanced CNI with Cilium and Istio service mesh.
+              Operated Kubernetes across AWS, Azure, GCP and OpenStack, including zero-downtime upgrades across 5,000+ AKS clusters at Walmart. Cilium CNI and Istio mTLS for multi-tenant isolation at Grab.
             </p>
             <div class="project-tags">
               <span class="tag">Kubernetes</span>
@@ -1365,7 +1429,7 @@
           <div class="project-content">
             <h3>GitOps Transformation</h3>
             <p>
-              Led migration of 100+ microservices from Jenkins to ArgoCD-based GitOps, reducing deployment time by 70% and enabling self-service deployments for development teams.
+              Led migration of 107 microservices from Jenkins to GitOps on Argo CD at Grab, with automated canary deployments via Istio and Flagger and self-service deploys for development teams.
             </p>
             <div class="project-tags">
               <span class="tag">ArgoCD</span>
@@ -1383,7 +1447,7 @@
           <div class="project-content">
             <h3>Cloud Cost Optimization</h3>
             <p>
-              Implemented intelligent autoscaling with VPA, HPA, and Cluster Proportional Autoscaler. Achieved 30% cost reduction ($10K+ daily savings) through spot instances and resource right-sizing.
+              Walmart: rolled the Cluster Proportional Autoscaler across 5,000+ clusters, saving $10K/day (~$3.6M/yr). Grab: cut cloud spend 30% with VPA/HPA right-sizing, Karpenter and spot instances.
             </p>
             <div class="project-tags">
               <span class="tag">FinOps</span>
@@ -1400,7 +1464,7 @@
           <div class="project-content">
             <h3>GPU-Accelerated ML Platform</h3>
             <p>
-              Built GPU-based Kubernetes workloads with CUDA for large-scale ML model training. Integrated OpenFGA for fine-grained authorization in RAG-powered LLM systems.
+              Designed and operated GPU Kubernetes clusters (NVIDIA A100/H100, CUDA, DCGM) for ML training at Grab. Hosted LLMs on vLLM and a RAG system with OpenFGA fine-grained authorization.
             </p>
             <div class="project-tags">
               <span class="tag">GPU</span>
@@ -1418,7 +1482,7 @@
           <div class="project-content">
             <h3>Full-Stack Observability</h3>
             <p>
-              Deployed comprehensive monitoring stack with Prometheus, Grafana, ELK, and OpenTelemetry. Built custom dashboards and alerting reducing MTTR by 60%.
+              Observability for ~500 services at Groupon: OpenTelemetry across 400+ services, Thanos and Grafana HA, and an AWS → GCP EU migration with zero customer-visible disruption. I also <a href="https://medium.com/@sandeepblue15" target="_blank">write on Medium</a> about tracing AI agents with OpenTelemetry.
             </p>
             <div class="project-tags">
               <span class="tag">Prometheus</span>
@@ -1472,7 +1536,7 @@
             <p>+91-9999036455</p>
           </a>
           
-          <a href="https://www.linkedin.com/in/sandeep-singh-79b87829/" target="_blank" class="contact-card">
+          <a href="https://www.linkedin.com/in/sandeepsingh-sre/" target="_blank" class="contact-card">
             <i class="fab fa-linkedin"></i>
             <h3>LinkedIn</h3>
             <p>Connect Professionally</p>
@@ -1496,7 +1560,7 @@
   <!-- Footer -->
   <footer>
     <div class="social-links">
-      <a href="https://www.linkedin.com/in/sandeep-singh-79b87829/" target="_blank" class="social-link" title="LinkedIn">
+      <a href="https://www.linkedin.com/in/sandeepsingh-sre/" target="_blank" class="social-link" title="LinkedIn">
         <i class="fab fa-linkedin"></i>
       </a>
       <a href="https://github.com/sandy0509187" target="_blank" class="social-link" title="GitHub">
@@ -1509,9 +1573,9 @@
         <i class="fas fa-envelope"></i>
       </a>
     </div>
-    <p>&copy; 2025 Sandeep Singh. All rights reserved.</p>
+    <p>&copy; 2026 Sandeep Singh. All rights reserved.</p>
     <p style="margin-top: 0.5rem; opacity: 0.7;">
-      Lead SRE • Kubernetes Platform Architect • Bengaluru, India
+      Lead SRE / Platform Engineer • Kubernetes • Bengaluru, India
     </p>
   </footer>
 
