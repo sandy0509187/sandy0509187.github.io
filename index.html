@@ -3,198 +3,471 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sandeep Singh · Lead SRE / Platform Engineer</title>
-<meta name="description" content="Lead SRE and Platform Engineer, 13 years. Kubernetes at 5,000+ clusters (Walmart), GPU/LLM platform (Grab), observability for ~500 services (Groupon). kubernetes-sigs contributor. Open to Staff/Principal SRE, Platform and DevOps roles.">
+<title>Sandeep Singh · Lead SRE / Platform Engineer · Kubernetes</title>
+<meta name="description" content="Sandeep Singh, Lead SRE and Platform Engineer in Bengaluru with ~13 years in DevOps, 8+ in production Kubernetes. 5,000+ clusters at Walmart, GPU and LLM platform at Grab, observability for ~500 services at Groupon. kubernetes-sigs contributor. CKA.">
 <meta property="og:title" content="Sandeep Singh · Lead SRE / Platform Engineer">
-<meta property="og:description" content="Kubernetes at 5,000+ clusters, GPU/LLM infra, OpenTelemetry, $3.6M/yr cloud savings. Ex-Grab, Walmart.">
+<meta property="og:description" content="~13 years in production infrastructure. 5,000+ Kubernetes clusters, $10K/day cloud savings, GPU/LLM platforms, two merged kubernetes-sigs PRs.">
 <meta property="og:type" content="profile">
+<meta property="og:url" content="https://sandy0509187.github.io/">
+<meta property="og:image" content="https://sandy0509187.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='11' fill='%2322a06b'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Archivo+Black&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Sandeep Singh","jobTitle":"Lead Platform Engineer (SRE & Observability)","worksFor":{"@type":"Organization","name":"Groupon"},"address":{"@type":"PostalAddress","addressLocality":"Bengaluru","addressCountry":"IN"},"url":"https://sandy0509187.github.io/","sameAs":["https://www.linkedin.com/in/sandeepsingh-sre/","https://github.com/sandy0509187","https://medium.com/@sandeepblue15"],"knowsAbout":["Site Reliability Engineering","Kubernetes","Platform Engineering","Observability","OpenTelemetry","GitOps","GPU infrastructure"]}
+</script>
 <style>
-  :root { --bg:#d9d5c7; --panel:#e4e1d5; --ink:#1b1b1b; --muted:#4a4a44; }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  body { background:var(--bg); color:var(--ink); font:14px/1.55 'Space Mono', monospace; padding:24px 16px 48px; }
-  a { color:inherit; }
-  .wrap { max-width:1040px; margin:0 auto; display:grid; gap:18px; }
-  .panel { background:var(--panel); border-radius:18px; padding:36px 40px; position:relative; overflow:hidden; }
-  .tag { display:inline-block; border:2px solid var(--ink); background:var(--panel); padding:6px 16px;
-         font:700 22px 'Space Mono', monospace; letter-spacing:.5px; text-transform:uppercase; transform:rotate(-2deg); }
-  .tag b { font-family:'Archivo Black', sans-serif; font-weight:400; }
-  .tag.r { transform:rotate(3deg); }
-  .kicker { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
-  .kicker span { text-decoration:underline; }
+:root{
+  --bg:#f5f4ef; --panel:#ffffff; --ink:#14171c; --muted:#5b6270; --line:#e3e1d8; --soft:#efede6;
+  --ok:#1f9d63; --ok-soft:#e3f4ea; --bad:#d4493b;
+  --term:#0f141b; --term-ink:#d7dde6; --term-dim:#7d8796;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace; --sans:"IBM Plex Sans",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#0d1117; --panel:#151b23; --ink:#e6e9ee; --muted:#9aa4b2; --line:#262f3b; --soft:#1b2330; --ok-soft:#12321f; }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{overflow-x:clip;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono)}
+.muted{color:var(--muted)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px var(--ok-soft);vertical-align:middle}
+@media (prefers-reduced-motion:no-preference){ .dot{animation:pulse 2.4s ease-in-out infinite} @keyframes pulse{50%{box-shadow:0 0 0 7px transparent}} }
 
-  /* hero */
-  .hero { display:grid; grid-template-columns:1.25fr 1fr; gap:28px; align-items:center; }
-  .name { margin:28px 0 18px; display:grid; gap:14px; justify-items:start; }
-  .name .tag { font-size:44px; padding:6px 20px; }
-  .name .tag:last-child { margin-left:90px; }
-  .doodle { width:90px; height:50px; margin:-6px 0 -8px 30px; }
-  .pitch { max-width:46ch; margin-bottom:20px; }
-  .stats { display:grid; grid-template-columns:repeat(4,1fr); border-top:2px solid var(--ink); border-bottom:2px solid var(--ink); }
-  .stats div { padding:10px 8px; border-right:1px dashed var(--ink); }
-  .stats div:last-child { border-right:0; }
-  .stats strong { display:block; font:400 22px 'Archivo Black', sans-serif; }
-  .stats small { font-size:10.5px; text-transform:uppercase; line-height:1.3; display:block; }
-  .photo { aspect-ratio:4/5; width:100%; max-width:300px; justify-self:center; background:#bdb9ab; border-radius:6px; position:relative; display:grid; place-items:center;
-           font:400 110px 'Archivo Black', sans-serif; color:var(--panel); }
-  .photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:grayscale(1) contrast(1.05); border-radius:6px; }
-  .photo .tag { position:absolute; bottom:22px; right:-14px; font-size:15px; color:var(--ink); white-space:nowrap; }
-  .cta { display:flex; flex-wrap:wrap; gap:10px; margin-top:20px; }
-  .btn { border:2px solid var(--ink); padding:7px 14px; text-decoration:none; font-weight:700; font-size:12px; text-transform:uppercase; }
-  .btn.dark { background:var(--ink); color:var(--panel); }
-  .btn:hover { transform:translate(-2px,-2px); box-shadow:3px 3px 0 var(--ink); }
+.bar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:18px;height:56px;font-size:14px}
+.bar .st{display:flex;align-items:center;gap:10px;font-weight:500}
+.bar nav{margin-left:auto;display:flex;gap:20px}
+.bar nav a{text-decoration:none;color:var(--muted)} .bar nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn:hover{transform:translateY(-1px)}
+@media (max-width:820px){.bar nav{display:none}.bar .st span.long{display:none}.bar .btn{margin-left:auto}}
 
-  /* impact */
-  .head { display:flex; align-items:center; gap:14px; margin-bottom:26px; }
-  .head svg { width:34px; height:34px; }
-  .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:22px 30px; }
-  .item { display:grid; grid-template-columns:22px 1fr; gap:6px; }
-  .item::before { content:'✱'; font-size:20px; line-height:1.1; }
-  .item h3 { font-size:12px; text-transform:uppercase; line-height:1.35; margin-bottom:3px; }
-  .item p { font-size:12px; color:var(--muted); }
-  mark { background:none; font-weight:700; color:var(--ink); box-shadow:inset 0 -6px 0 #bdb9ab; }
+.hero{padding:56px 0 28px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:start}
+.eyebrow{font:500 13px var(--mono);letter-spacing:.5px;color:var(--muted);text-transform:uppercase}
+h1{font-size:clamp(40px,6vw,64px);line-height:1.02;letter-spacing:-1.5px;margin:14px 0 14px;font-weight:700}
+.role{font-size:22px;font-weight:500}
+.pitch{font-size:18px;color:var(--muted);max-width:52ch;margin:16px 0 24px}
+.pitch b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.who{display:flex;align-items:center;gap:14px;margin-top:28px;font-size:14px;color:var(--muted)}
+.who img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chip{font:500 12px var(--mono);padding:3px 9px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--muted)}
 
-  /* career + writing */
-  .split { display:grid; grid-template-columns:1.2fr 1fr; gap:40px; }
-  .rows { list-style:none; }
-  .rows li { display:grid; grid-template-columns:92px 1fr; gap:10px; padding:9px 0; border-bottom:1px dashed var(--ink); font-size:12.5px; }
-  .rows li:last-child { border-bottom:0; }
-  .rows .yr { font-weight:700; }
-  .rows b { text-transform:uppercase; }
-  .rows small { display:block; color:var(--muted); font-size:11.5px; }
-  .links { list-style:none; display:grid; gap:10px; font-size:12.5px; }
-  .links li { display:grid; grid-template-columns:22px 1fr; }
-  .links small { color:var(--muted); display:block; font-size:11px; }
+.term{background:var(--term);color:var(--term-ink);border-radius:14px;overflow:hidden;box-shadow:0 20px 50px -24px rgba(0,0,0,.45);font:13.5px/1.6 var(--mono);min-width:0}
+.term .tbar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#161d27;color:var(--term-dim);font-size:12px}
+.term .tbar i{width:11px;height:11px;border-radius:50%;background:#3a4452;display:inline-block}
+.term .tbar span{margin-left:8px}
+.term .out{padding:16px 18px;height:300px;overflow:auto;white-space:pre;}
+.term .p{color:#7ee2a8} .term .c{color:#fff} .term .d{color:var(--term-dim)} .term .y{color:#ffd479} .term .g{color:#7ee2a8} .term .b{color:#8ab4ff}
+.term .out a{color:#8ab4ff}
+.term form{display:flex;gap:8px;padding:0 18px 12px;align-items:center}
+.term input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:#fff;font:inherit}
+.term .cmds{display:flex;flex-wrap:wrap;gap:6px;padding:12px 14px 14px;border-top:1px solid #222b37}
+.term .cmds button{font:500 12px var(--mono);background:#1b2430;color:#cfd6e0;border:1px solid #2a3442;border-radius:6px;padding:5px 9px;cursor:pointer}
+.term .cmds button:hover,.term .cmds button:focus-visible{border-color:#7ee2a8;color:#fff;outline:0}
 
-  /* toolbox */
-  .tools { display:grid; grid-template-columns:repeat(3,1fr); gap:22px 30px; }
-  .tool { display:grid; grid-template-columns:52px 1fr; gap:12px; align-items:start; }
-  .tool i { font-size:34px; }
-  .tool h3 { font-size:12px; text-transform:uppercase; text-decoration:underline; margin-bottom:2px; }
-  .tool p { font-size:11.5px; color:var(--muted); line-height:1.4; }
+section{padding:44px 0}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:22px;flex-wrap:wrap}
+.sh h2{font-size:28px;letter-spacing:-.5px}
+.sh .tag{font:500 12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px}
 
-  /* connect */
-  .connect { display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:center; }
-  .connect ul { list-style:none; display:grid; gap:8px; font-size:13px; }
-  .connect li i { width:22px; }
-  footer { text-align:center; font-size:11px; color:var(--muted); }
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.stat{padding:18px 18px 16px}
+.stat .k{font:500 11.5px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.6px;display:flex;justify-content:space-between;gap:8px}
+.stat .k em{font-style:normal;color:var(--ok)}
+.stat .v{font-size:34px;font-weight:700;letter-spacing:-1px;margin:6px 0 2px}
+.stat .s{font-size:13.5px;color:var(--muted)}
+@media (max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.stat .v{font-size:28px}.stat{padding:14px}.term .out{font-size:12px}}
 
-  @media (max-width:820px) {
-    .panel { padding:28px 22px; }
-    .hero, .split, .connect { grid-template-columns:1fr; }
-    .photo { max-width:320px; }
-    .grid3, .tools { grid-template-columns:1fr 1fr; }
-    .name .tag { font-size:32px; }
-    .name .tag:last-child { margin-left:40px; }
-  }
-  @media (max-width:520px) {
-    .grid3, .tools, .stats { grid-template-columns:1fr 1fr; }
-    .stats div:nth-child(2) { border-right:0; }
-  }
+.uptime{padding:22px}
+.uphead{display:flex;justify-content:space-between;font-size:14px;margin-bottom:14px;gap:12px;flex-wrap:wrap}
+.track{position:relative;height:44px;border-radius:8px;background:var(--soft);overflow:hidden}
+.seg{position:absolute;top:0;bottom:0;display:flex;align-items:center;justify-content:center;font:600 12px var(--mono);color:#fff;text-decoration:none;border-right:2px solid var(--panel);overflow:hidden;white-space:nowrap}
+.seg:hover{filter:brightness(1.12)}
+.years{position:relative;height:20px;margin-top:6px;font:12px var(--mono);color:var(--muted)}
+.years span{position:absolute;transform:translateX(-50%)}
+.years span:first-child{transform:none}.years span:last-child{transform:translateX(-100%)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;font-size:13.5px;color:var(--muted)}
+.legend b{color:var(--ink);font-weight:600}
+@media (max-width:640px){.seg{font-size:0}.years span:nth-child(even){display:none}}
+
+.pms{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pm{padding:20px;display:flex;flex-direction:column;gap:10px}
+.pm .top{display:flex;justify-content:space-between;align-items:center;font:500 12px var(--mono);color:var(--muted)}
+.pm .res{background:var(--ok-soft);color:var(--ok);padding:2px 8px;border-radius:999px;font-weight:700}
+.pm h3{font-size:18px;line-height:1.3}
+.pm dl{display:grid;gap:8px;font-size:14px}
+.pm dt{font:700 11px var(--mono);text-transform:uppercase;letter-spacing:.8px;color:var(--muted)}
+.pm .impact{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font-weight:600}
+@media (max-width:960px){.pms{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.pms{grid-template-columns:1fr}}
+
+.prs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pr{padding:20px;display:flex;flex-direction:column;gap:10px;text-decoration:none;min-width:0}
+.pr:hover{border-color:var(--ink)}
+.pr .repo{font:500 13px var(--mono);color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.merged{display:inline-flex;align-items:center;gap:6px;background:#8250df;color:#fff;font:600 12px var(--sans);padding:3px 10px;border-radius:999px}
+.pr h3{font-size:18px;line-height:1.35}
+.pr p{font-size:14.5px;color:var(--muted)}
+.pr .meta{font:12.5px var(--mono);color:var(--muted);margin-top:auto}
+.diff{font:12.5px/1.55 var(--mono);background:var(--soft);border-radius:8px;padding:10px 12px;overflow-x:auto;white-space:pre}
+.diff .a{color:var(--ok)} .diff .r{color:var(--bad)}
+@media (max-width:820px){.prs{grid-template-columns:1fr}}
+
+.roles{display:grid;gap:10px}
+details.role{overflow:hidden}
+details.role summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:170px 1fr auto;gap:16px;align-items:center;padding:18px 20px}
+details.role summary::-webkit-details-marker{display:none}
+details.role summary .when{font:500 13px var(--mono);color:var(--muted)}
+details.role summary h3{font-size:17px}
+details.role summary h3 span{font-weight:400;color:var(--muted)}
+details.role summary .ctx{font-size:14px;color:var(--muted)}
+details.role summary .chev{font:18px var(--mono);color:var(--muted);transition:transform .2s}
+details.role[open] summary .chev{transform:rotate(90deg)}
+details.role ul{padding:0 20px 20px 206px;display:grid;gap:8px;font-size:15px}
+details.role li{list-style:none;position:relative}
+details.role li::before{content:"";position:absolute;left:-16px;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--ok)}
+@media (max-width:720px){details.role summary{grid-template-columns:1fr auto}details.role summary .when{grid-column:1/-1}details.role ul{padding:0 20px 20px 36px}}
+.earlier{font-size:14.5px;color:var(--muted);padding:6px 4px}
+
+.two{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
+.stack{padding:20px;display:grid;gap:14px}
+.stack .row{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:start}
+.stack .row b{font:600 12.5px var(--mono);text-transform:uppercase;letter-spacing:.5px;color:var(--muted);padding-top:3px}
+.writing{padding:20px;display:grid;gap:14px;align-content:start}
+.writing a{display:block;text-decoration:none}
+.writing a b{display:block;font-weight:600}
+.writing a:hover b{text-decoration:underline}
+.writing small{color:var(--muted);font-size:13.5px}
+@media (max-width:820px){.two{grid-template-columns:1fr}.stack .row{grid-template-columns:1fr}}
+
+.contact{padding:30px;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.contact h2{font-size:30px;letter-spacing:-.5px;margin-bottom:10px}
+.links{display:grid;gap:10px;font-size:15px}
+.links a{display:flex;gap:12px;align-items:center;text-decoration:none;padding:10px 12px;border:1px solid var(--line);border-radius:10px}
+.links a:hover{border-color:var(--ink)}
+.links svg{width:18px;height:18px;flex:none}
+@media (max-width:820px){.hero,.contact{grid-template-columns:minmax(0,1fr)}.hero{gap:28px;padding-top:36px}}
+footer{padding:30px 0 50px;font:13px var(--mono);color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+:focus-visible{outline:2px solid var(--ok);outline-offset:2px}
+
+@media print{
+  .bar,.term,.cta,footer,.uptime{display:none} body{background:#fff;color:#000} .card{border-color:#ccc}
+  details.role>ul{display:grid!important} section{padding:14px 0} .hero{grid-template-columns:1fr;padding-top:0}
+}
 </style>
 </head>
 <body>
+
+<header class="bar">
+  <div class="wrap">
+    <div class="st"><span class="dot" aria-hidden="true"></span><span>Open to work<span class="long"> · Staff / Principal SRE &amp; Platform roles</span></span></div>
+    <nav aria-label="Sections">
+      <a href="#impact">Impact</a><a href="#postmortems">Postmortems</a><a href="#upstream">Upstream</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="Sandeep-Singh.pdf" download>Resume PDF</a>
+  </div>
+</header>
+
 <main class="wrap">
 
-  <!-- HERO -->
-  <section class="panel hero">
+  <div class="hero">
     <div>
-      <p class="kicker">Lead SRE <span>/ Platform</span> Engineer · Bengaluru</p>
-      <div class="name">
-        <span class="tag"><b>Sandeep</b></span>
-        <svg class="doodle" viewBox="0 0 90 50" fill="none" stroke="#1b1b1b" stroke-width="2" stroke-linecap="round"><path d="M4 8c20-6 34 4 26 14s-18 0-8-6 30 2 40 22"/><path d="M54 32l8 6 2-10"/></svg>
-        <span class="tag r"><b>Singh</b></span>
-      </div>
-      <p class="pitch">13 years running production infrastructure. I make platforms <mark>reliable, cheaper and easier to ship on</mark>, from Kubernetes at Walmart scale to GPU &amp; LLM serving at Grab.</p>
-      <div class="stats">
-        <div><strong>5,000+</strong><small>K8s clusters run</small></div>
-        <div><strong>$3.6M</strong><small>yearly cloud savings</small></div>
-        <div><strong>~500</strong><small>services observed</small></div>
-        <div><strong>2</strong><small>k8s-sigs PRs merged</small></div>
-      </div>
+      <div class="eyebrow">Bengaluru, India · ~13 years in production</div>
+      <h1>Sandeep Singh</h1>
+      <div class="role">Lead SRE / Platform Engineer · Kubernetes</div>
+      <p class="pitch">I run the platforms other engineers ship on: <b>5,000+ Kubernetes clusters</b> at Walmart, a <b>GPU and LLM platform</b> at Grab, and today <b>observability, CI/CD and DR for ~500 services</b> at Groupon. I like boring deploys, honest SLOs and cloud bills that go down.</p>
       <div class="cta">
-        <a class="btn dark" href="Sandeep-Singh.pdf" download>Resume ↓</a>
-        <a class="btn" href="https://www.linkedin.com/in/sandeepsingh-sre/" target="_blank">LinkedIn</a>
-        <a class="btn" href="mailto:sandeepblue15@gmail.com">Email</a>
+        <a class="btn" href="mailto:sandeepblue15@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/sandeepsingh-sre/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/sandy0509187" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="Sandeep-Singh.pdf" download>Resume ↓</a>
+      </div>
+      <div class="who">
+        <img src="photo.jpg" alt="Sandeep Singh" onerror="this.remove()">
+        <div>
+          <div style="color:var(--ink);font-weight:600">Now: Lead Platform Engineer, Groupon</div>
+          <div class="chips"><span class="chip">ex-Grab</span><span class="chip">ex-Walmart</span><span class="chip">CKA</span><span class="chip">kubernetes-sigs contributor</span></div>
+        </div>
       </div>
     </div>
-    <div class="photo">SS
-      <img src="photo.jpg" alt="Sandeep Singh" onerror="this.remove()">
-      <span class="tag r">Ex-Grab · Walmart</span>
+
+    <div class="term" role="region" aria-label="Interactive terminal with facts about Sandeep">
+      <div class="tbar"><i></i><i></i><i></i><span>sandeep@prod: ~</span></div>
+      <div class="out" id="out" aria-live="polite"></div>
+      <form id="f" autocomplete="off"><span class="p">$</span><input id="in" aria-label="Type a command, or help" placeholder="type help, or click a command"></form>
+      <div class="cmds" id="cmds"></div>
+    </div>
+  </div>
+
+  <section id="impact">
+    <div class="sh"><h2>Impact</h2><span class="tag">numbers from production work</span></div>
+    <div class="stats">
+      <div class="card stat"><div class="k">Clusters operated <em>●</em></div><div class="v">5,000+</div><div class="s">AKS, GKE and OpenStack at Walmart, with zero-downtime AKS upgrades</div></div>
+      <div class="card stat"><div class="k">Cloud saved <em>●</em></div><div class="v">$10K/day</div><div class="s">~$3.6M a year with the Cluster Proportional Autoscaler</div></div>
+      <div class="card stat"><div class="k">Spend cut <em>●</em></div><div class="v">30%</div><div class="s">VPA/HPA right-sizing, Karpenter and spot at Grab</div></div>
+      <div class="card stat"><div class="k">On-call toil <em>●</em></div><div class="v">~62%</div><div class="s">repetitive toil deflected in 60 days by a Slack agent I built</div></div>
+      <div class="card stat"><div class="k">Services to GitOps <em>●</em></div><div class="v">107</div><div class="s">moved from Jenkins to Argo CD, with Istio and Flagger canaries</div></div>
+      <div class="card stat"><div class="k">OpenTelemetry rollout <em>●</em></div><div class="v">400+</div><div class="s">Go, Java and Python apps at Groupon, retiring the legacy metric stack</div></div>
+      <div class="card stat"><div class="k">Services I run ops for <em>●</em></div><div class="v">~500</div><div class="s">observability, CI/CD and DR across the US and EU on GKE</div></div>
+      <div class="card stat"><div class="k">Teams on my runbook <em>●</em></div><div class="v">100+</div><div class="s">adopted my Kubernetes upgrade playbook at Walmart</div></div>
+    </div>
+
+    <div class="card uptime" style="margin-top:14px">
+      <div class="uphead"><b>Career timeline</b><span class="muted mono" style="font-size:13px">2015 → today · click a block for the role</span></div>
+      <div class="track" id="track"></div>
+      <div class="years" id="years"></div>
+      <div class="legend"><span><b>~13 years</b> in DevOps, SRE and platform roles</span><span><b>8+ years</b> of production Kubernetes</span><span><b>AWS, GCP, Azure</b> and OpenStack</span></div>
     </div>
   </section>
 
-  <!-- IMPACT -->
-  <section class="panel">
-    <div class="head">
-      <span class="tag">My <b>Impact</b></span>
-      <svg viewBox="0 0 34 34" fill="none" stroke="#1b1b1b" stroke-width="2"><circle cx="17" cy="17" r="15"/><circle cx="12" cy="14" r="1.4" fill="#1b1b1b"/><circle cx="22" cy="14" r="1.4" fill="#1b1b1b"/><path d="M10 21c4 5 10 5 14 0" stroke-linecap="round"/></svg>
-    </div>
-    <div class="grid3">
-      <div class="item"><div><h3>$3.6M / year saved</h3><p>Cluster Proportional Autoscaler across <mark>5,000+ AKS clusters</mark> at Walmart. Became the org-wide scaling standard.</p></div></div>
-      <div class="item"><div><h3>30% cloud spend cut</h3><p>VPA/HPA right-sizing, Karpenter and spot on a multi-region EKS AI/ML platform at Grab.</p></div></div>
-      <div class="item"><div><h3>107 services to GitOps</h3><p>Jenkins → Argo CD, with Istio + Flagger canaries. Self-service deploys for every team.</p></div></div>
-      <div class="item"><div><h3>~62% on-call toil gone</h3><p>Slack on-call agent I built (Python, Claude Agent SDK, MCP), with approval gates. <mark>60 days</mark>.</p></div></div>
-      <div class="item"><div><h3>Zero-disruption migration</h3><p>AWS → GCP EU observability move at Groupon, plus <mark>OpenTelemetry on 400+ services</mark>.</p></div></div>
-      <div class="item"><div><h3>GPU &amp; LLM infra</h3><p>A100/H100 Kubernetes clusters, vLLM serving, RAG with OpenFGA authorization.</p></div></div>
-    </div>
-  </section>
-
-  <!-- CAREER + WRITING -->
-  <section class="panel split">
-    <div>
-      <div class="head"><span class="tag r">Career</span></div>
-      <ul class="rows">
-        <li><span class="yr">2026 –</span><div><b>Groupon</b> · Lead Platform Engineer<small>Team of 6 · observability, CI/CD, DR for ~500 services (US + EU)</small></div></li>
-        <li><span class="yr">2024–26</span><div><b>Grab</b> · Lead SRE, AI/ML Infra<small>Team of 4–5 · Risk, Fraud, KYC ML platform on EKS</small></div></li>
-        <li><span class="yr">2022–24</span><div><b>Walmart</b> · Sr SWE, Cloud Native Platform<small>5,000+ clusters · AKS, GKE, OpenStack · PCI</small></div></li>
-        <li><span class="yr">2021–22</span><div><b>Maveric</b> · DevOps Lead<small>Banking cloud migration · GKE security</small></div></li>
-        <li><span class="yr">2015–21</span><div><b>Infosys · Nagarro</b> · DevOps<small>OpenShift, Jenkins at scale, Ansible · CKA certified</small></div></li>
-      </ul>
-    </div>
-    <div>
-      <div class="head"><span class="tag">Open <b>Source</b> &amp; Writing</span></div>
-      <ul class="links">
-        <li><i class="fa-brands fa-github"></i><div><a href="https://github.com/kubernetes-sigs/model-serving-signals/pull/90" target="_blank">KV-cache signal for vLLM &amp; TRT-LLM</a><small>kubernetes-sigs/model-serving-signals · merged</small></div></li>
-        <li><i class="fa-brands fa-github"></i><div><a href="https://github.com/kubernetes-sigs/dra-example-driver/pull/317" target="_blank">DRA firstAvailable subrequest fix</a><small>kubernetes-sigs/dra-example-driver · merged</small></div></li>
-        <li><i class="fa-brands fa-medium"></i><div><a href="https://medium.com/@sandeepblue15/agent-roi-is-a-tracing-problem-6a0e735c8b9c" target="_blank">Agent ROI Is a Tracing Problem</a><small>OpenTelemetry for AI agents</small></div></li>
-        <li><i class="fa-brands fa-medium"></i><div><a href="https://medium.com/@sandeepblue15/the-end-of-an-era-migrating-from-nginx-ingress-to-gateway-api-with-argo-rollouts-canary-72f1b38649d7" target="_blank">NGINX Ingress → Gateway API</a><small>with Argo Rollouts canary</small></div></li>
-        <li><i class="fa-brands fa-medium"></i><div><a href="https://medium.com/@sandeepblue15/fine-grained-authorization-in-rag-systems-with-openfga-a-technical-deep-dive-52b5024bf99d" target="_blank">Fine-grained auth for RAG with OpenFGA</a><small>ReBAC before the LLM sees data</small></div></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- TOOLBOX -->
-  <section class="panel">
-    <div class="head"><span class="tag">What I <b>Work With</b></span></div>
-    <div class="tools">
-      <div class="tool"><i class="fa-solid fa-dharmachakra"></i><div><h3>Kubernetes</h3><p>EKS, GKE, AKS, Cilium, Istio, Karpenter, DRA</p></div></div>
-      <div class="tool"><i class="fa-solid fa-chart-line"></i><div><h3>Observability</h3><p>OpenTelemetry, Prometheus, Thanos, Grafana, ELK, Datadog</p></div></div>
-      <div class="tool"><i class="fa-solid fa-code-branch"></i><div><h3>GitOps &amp; IaC</h3><p>Argo CD, Flux, Terraform, Helm, GitHub Actions</p></div></div>
-      <div class="tool"><i class="fa-solid fa-microchip"></i><div><h3>AI Infra &amp; AIOps</h3><p>A100/H100, vLLM, DCGM, MCP agents, Claude Code</p></div></div>
-      <div class="tool"><i class="fa-solid fa-cloud"></i><div><h3>Cloud &amp; FinOps</h3><p>AWS, GCP, Azure · right-sizing, spot, autoscaling</p></div></div>
-      <div class="tool"><i class="fa-solid fa-shield-halved"></i><div><h3>Reliability &amp; Security</h3><p>SLOs, error budgets, incident command, BCDR, OPA, PCI</p></div></div>
+  <section id="postmortems">
+    <div class="sh"><h2>Postmortems</h2><span class="tag">problems I owned, written the way SREs write them</span></div>
+    <div class="pms">
+      <article class="card pm">
+        <div class="top"><span>Walmart · WCNP</span><span class="res">resolved</span></div>
+        <h3>Overprovisioning was costing money on every cluster</h3>
+        <dl><div><dt>Cause</dt><dd>A systemic overprovisioner scaling inefficiency across the fleet.</dd></div>
+        <div><dt>Fix</dt><dd>Integrated the Kubernetes SIG Cluster Proportional Autoscaler across all 5,000+ clusters.</dd></div></dl>
+        <div class="impact">$10K/day saved (~$3.6M/yr). Became the org-wide scaling standard.</div>
+      </article>
+      <article class="card pm">
+        <div class="top"><span>Walmart · WCNP</span><span class="res">resolved</span></div>
+        <h3>Upgrading 5,000+ clusters without downtime</h3>
+        <dl><div><dt>Problem</dt><dd>Kubernetes version upgrades across 5,000+ AKS clusters needed one safe, repeatable path.</dd></div>
+        <div><dt>Fix</dt><dd>Wrote the Ansible, Python and shell upgrade playbook, covering bootstrapping on AKS, GKE and OpenStack.</dd></div></dl>
+        <div class="impact">Zero-downtime upgrades. Adopted as the runbook by 100+ teams.</div>
+      </article>
+      <article class="card pm">
+        <div class="top"><span>Grab · AI/ML platform</span><span class="res">resolved</span></div>
+        <h3>IP exhaustion on a multi-tenant EKS platform</h3>
+        <dl><div><dt>Cause</dt><dd>Pod IPs running out across multi-tenant namespaces.</dd></div>
+        <div><dt>Fix</dt><dd>Moved to Cilium CNI, with network policy enforcement and Istio mTLS between tenants.</dd></div></dl>
+        <div class="impact">IP exhaustion resolved, with tenant isolation enforced.</div>
+      </article>
+      <article class="card pm">
+        <div class="top"><span>Grab · on-call</span><span class="res">resolved</span></div>
+        <h3>On-call buried in repetitive requests</h3>
+        <dl><div><dt>Cause</dt><dd>MR reviews, Argo CD sync errors and access requests handled by hand.</dd></div>
+        <div><dt>Fix</dt><dd>Built a Slack on-call assistant (Python, Claude Agent SDK, MCP) with approval gates and audit logging.</dd></div></dl>
+        <div class="impact">~62% of repetitive on-call toil deflected in 60 days.</div>
+      </article>
+      <article class="card pm">
+        <div class="top"><span>Groupon · observability</span><span class="res">caught</span></div>
+        <h3>Silent log loss, found before a migration</h3>
+        <dl><div><dt>Cause</dt><dd>Two silent data-loss defects in the logging path, ahead of the AWS → GCP EU cutover.</dd></div>
+        <div><dt>Fix</dt><dd>Caught both before cutover, while running a 48-node tiered Elasticsearch cluster.</dd></div></dl>
+        <div class="impact">Loss of ~1.9M docs/day caught before cutover. Regional cutover with zero customer-visible disruption.</div>
+      </article>
+      <article class="card pm">
+        <div class="top"><span>Grab · FinOps</span><span class="res">resolved</span></div>
+        <h3>An AI/ML platform paying for capacity it didn't use</h3>
+        <dl><div><dt>Problem</dt><dd>Right-sizing and autoscaling on a multi-region EKS platform.</dd></div>
+        <div><dt>Fix</dt><dd>Goldilocks-driven VPA/HPA right-sizing, Karpenter cluster autoscaling and spot instances.</dd></div></dl>
+        <div class="impact">Cloud spend down 30%.</div>
+      </article>
     </div>
   </section>
 
-  <!-- CONNECT -->
-  <section class="panel connect">
-    <div>
-      <span class="tag r">Connect <b>With Me</b></span>
-      <p style="margin-top:18px;max-width:40ch">Open to <mark>Staff / Principal SRE, Platform and DevOps</mark> roles: Bengaluru, remote, or relocation to UAE, Singapore, EU, UK.</p>
+  <section id="upstream">
+    <div class="sh"><h2>Upstream</h2><span class="tag">merged into kubernetes-sigs</span></div>
+    <div class="prs">
+      <a class="card pr" href="https://github.com/kubernetes-sigs/dra-example-driver/pull/317" target="_blank" rel="noopener">
+        <div class="repo"><span class="merged">● Merged</span>kubernetes-sigs/dra-example-driver #317</div>
+        <h3>Apply main request configs to firstAvailable subrequests</h3>
+        <p>With DRA's firstAvailable, the allocation result is named like <span class="mono">gpu/big</span>. The reference driver compared names exactly, so a claim config for <span class="mono">gpu</span> was silently ignored and the device got the default. I fixed the match and added a table test that fails only without the fix. The bug was reported by another contributor in #316.</p>
+<div class="diff"><span class="r">- slices.Contains(c.Requests, result.Request)</span>
+<span class="a">+ slices.Contains(c.Requests, result.Request) ||</span>
+<span class="a">+ slices.Contains(c.Requests,</span>
+<span class="a">+   resourceclaim.BaseRequestRef(result.Request))</span></div>
+        <div class="meta">Dec 2026 · +97 −1 · Go · Dynamic Resource Allocation</div>
+      </a>
+      <a class="card pr" href="https://github.com/kubernetes-sigs/model-serving-signals/pull/90" target="_blank" rel="noopener">
+        <div class="repo"><span class="merged">● Merged</span>kubernetes-sigs/model-serving-signals #90</div>
+        <h3>KV-cache utilization signal for vLLM and TensorRT-LLM</h3>
+        <p>Each inference engine exposed KV-cache usage under a different metric name, and a vLLM rename had broken routers and autoscalers that read it. I proposed a standard signal (#85), then added the contract entry, engine mappings, tests, docs and a per-pod Grafana panel.</p>
+<div class="diff"><span class="a">+ gen_ai.server.kv_cache.utilization</span>  (gauge, 0 to 1)
+<span class="a">+ mappings: vllm, trt-llm</span>
+<span class="a">+ grafana: max across series, not sum</span></div>
+        <div class="meta">Dec 2026 · LLM serving observability</div>
+      </a>
     </div>
-    <ul>
-      <li><i class="fa-regular fa-envelope"></i><a href="mailto:sandeepblue15@gmail.com">sandeepblue15@gmail.com</a></li>
-      <li><i class="fa-solid fa-phone"></i><a href="tel:+919999036455">+91 99990 36455</a></li>
-      <li><i class="fa-brands fa-linkedin"></i><a href="https://www.linkedin.com/in/sandeepsingh-sre/" target="_blank">in/sandeepsingh-sre</a></li>
-      <li><i class="fa-brands fa-github"></i><a href="https://github.com/sandy0509187" target="_blank">github.com/sandy0509187</a></li>
-      <li><i class="fa-brands fa-medium"></i><a href="https://medium.com/@sandeepblue15" target="_blank">medium.com/@sandeepblue15</a></li>
-    </ul>
   </section>
 
-  <footer>© 2026 Sandeep Singh · Bengaluru, India</footer>
+  <section id="experience">
+    <div class="sh"><h2>Experience</h2><span class="tag">click a role to expand</span></div>
+    <div class="roles">
+      <details class="card role" id="r-groupon" open>
+        <summary><span class="when">Jul 2026 → now</span><div><h3>Groupon <span>· Lead Platform Engineer (SRE &amp; Observability)</span></h3><div class="ctx">Team of 6 · observability, CI/CD and operational excellence for ~500 services, US and EU, on GKE</div></div><span class="chev">›</span></summary>
+        <ul>
+          <li>Led the OpenObserve proof of concept and adoption proposal to consolidate five tools, and redesigned the ELK pipeline (dual-write, Kafka → Fluent Bit) without disturbing the live stack.</li>
+          <li>Leading the AWS → GCP EMEA observability migration: the EU logging stack on GKE, the cost estimate that got approval, and the Elasticsearch 7.17 → 8.12 (ECK) cutover on Flux.</li>
+          <li>Run a 48-node tiered-disk Elasticsearch cluster; cut log volume and storage cost with ingest sampling, field pruning and a cold HDD tier, and caught two silent data-loss defects (~1.9M docs/day) before cutover.</li>
+          <li>Rolling out OpenTelemetry SDK instrumentation across 400+ Go, Java and Python apps to retire the legacy metric stack; hardened Grafana HA and Thanos Querier.</li>
+          <li>Leading the Jenkins → GitHub Actions migration with three engineers, using AI agents and follow-the-sun handoffs, with a live tracker for business stakeholders.</li>
+          <li>Built AI agents (Claude Code, MCP) that find infrastructure gaps, generate upgrade rollback plans with DB-safe gates, and check metric cardinality against live Thanos before merge.</li>
+        </ul>
+      </details>
+      <details class="card role" id="r-grab">
+        <summary><span class="when">Jun 2024 → Jun 2026</span><div><h3>Grab <span>· Lead SRE (AI/ML Infrastructure)</span></h3><div class="ctx">Team of 4–5 · multi-tenant AI/ML platform for Risk, Fraud, KYC and Safety, plus B2B ML infra for GrabDefence · multi-region EKS, 40+ ML services</div></div><span class="chev">›</span></summary>
+        <ul>
+          <li>Designed and operated GPU Kubernetes clusters (NVIDIA A100/H100, CUDA) for model training, with DCGM Exporter and Prometheus; hosted LLMs on vLLM and a RAG system with OpenFGA authorisation.</li>
+          <li>Designed the EKS BCDR strategy (cross-region failover, replication, automated recovery), validated with Locust stress tests.</li>
+          <li>Built the internal GitOps platform on Argo CD, moving 107 services off Jenkins, with Istio and Flagger canaries.</li>
+          <li>Cut cloud spend 30% with Goldilocks-driven VPA/HPA, Karpenter and spot; fixed IP exhaustion with Cilium.</li>
+          <li>Built a Slack on-call assistant (Python, Claude Agent SDK, MCP): ~62% of repetitive toil deflected in 60 days.</li>
+          <li>Incident commander for P0/P1; ran the SLO and error-budget programme with burn-rate alerting and weekly reliability reviews, and presented reliability posture to senior engineering leadership.</li>
+          <li>Built the team from near-zero to full delivery capacity.</li>
+        </ul>
+      </details>
+      <details class="card role" id="r-walmart">
+        <summary><span class="when">Jun 2022 → Jun 2024</span><div><h3>Walmart Global Tech <span>· Senior Software Engineer, Platform &amp; Cloud Infrastructure (WCNP)</span></h3><div class="ctx">WCNP, the Kubernetes backbone for eCommerce, stores and fulfilment · 5,000+ clusters on AKS, GKE and OpenStack</div></div><span class="chev">›</span></summary>
+        <ul>
+          <li>Led zero-downtime Kubernetes upgrades across 5,000+ AKS clusters; wrote the upgrade playbook adopted by 100+ teams.</li>
+          <li>Integrated the SIG Cluster Proportional Autoscaler across all clusters: $10K/day (~$3.6M/yr) saved.</li>
+          <li>Led PCI compliance for GKE workloads (RBAC, workload identity, CIS, network policy); enforced OPA and Kyverno policy-as-code.</li>
+          <li>Velero backup and DR for cluster CRDs with RPO under 1 hour; full-stack observability with SLO-aligned alerting.</li>
+          <li>Mentored 5–6 platform engineers and ran workshops that drove WCNP adoption.</li>
+          <li>Lead Consultant for the IDC migration of VM-based apps to container microservices, including pre-sales solution architecture.</li>
+        </ul>
+      </details>
+      <details class="card role" id="r-maveric">
+        <summary><span class="when">Aug 2021 → May 2022</span><div><h3>Maveric Systems <span>· DevOps Lead (SDE2)</span></h3><div class="ctx">Cloud transformation for banking and fintech clients on AKS and GKE</div></div><span class="chev">›</span></summary>
+        <ul>
+          <li>Migrated on-prem workloads to AKS and GKE with Terraform-provisioned ephemeral environments, cutting provisioning time by ~70%.</li>
+          <li>Built a platform joining DevOps and SecOps: Snyk scanning, vulnerability gating and approval-gated delivery.</li>
+        </ul>
+      </details>
+      <details class="card role" id="r-infosys">
+        <summary><span class="when">Apr 2018 → Mar 2021</span><div><h3>Infosys <span>· Senior Associate Consultant, DevOps</span></h3><div class="ctx">Kubernetes and OpenShift platform support and CI/CD</div></div><span class="chev">›</span></summary>
+        <ul>
+          <li>L2/L3 production support and RCA for Kubernetes and OpenShift.</li>
+          <li>Moved Jenkins (CloudBees and OSS) onto OpenShift with containerised agents, cutting agent provisioning from minutes to seconds.</li>
+        </ul>
+      </details>
+      <div class="earlier" id="r-earlier"><b style="color:var(--ink)">Earlier:</b> Nagarro (Oct 2015 → Mar 2018, Jenkins CI/CD and Ansible for Airtel India) · RealNetworks (2015, build and release) · Comviva (May 2011 → Oct 2012, Linux admin)</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="two">
+      <div class="card stack">
+        <div class="sh" style="margin:0"><h2 style="font-size:22px">Stack</h2></div>
+        <div class="row"><b>Kubernetes</b><div class="chips"><span class="chip">EKS</span><span class="chip">GKE</span><span class="chip">AKS</span><span class="chip">OpenShift</span><span class="chip">Cilium</span><span class="chip">Istio</span><span class="chip">Karpenter</span><span class="chip">Helm</span><span class="chip">DRA</span></div></div>
+        <div class="row"><b>Observability</b><div class="chips"><span class="chip">OpenTelemetry</span><span class="chip">Prometheus</span><span class="chip">Thanos</span><span class="chip">Grafana</span><span class="chip">ELK</span><span class="chip">OpenObserve</span><span class="chip">Datadog</span></div></div>
+        <div class="row"><b>GitOps &amp; IaC</b><div class="chips"><span class="chip">Argo CD</span><span class="chip">Flux</span><span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">GitHub Actions</span><span class="chip">Flagger</span></div></div>
+        <div class="row"><b>AI infra</b><div class="chips"><span class="chip">A100/H100</span><span class="chip">CUDA</span><span class="chip">DCGM</span><span class="chip">vLLM</span><span class="chip">RAG</span><span class="chip">MCP</span><span class="chip">Claude Code</span></div></div>
+        <div class="row"><b>Reliability</b><div class="chips"><span class="chip">SLOs &amp; error budgets</span><span class="chip">incident command</span><span class="chip">BCDR</span><span class="chip">capacity planning</span></div></div>
+        <div class="row"><b>Security</b><div class="chips"><span class="chip">OPA</span><span class="chip">Kyverno</span><span class="chip">RBAC</span><span class="chip">workload identity</span><span class="chip">PCI DSS</span><span class="chip">OpenFGA</span></div></div>
+        <div class="row"><b>Cloud</b><div class="chips"><span class="chip">AWS</span><span class="chip">GCP</span><span class="chip">Azure</span><span class="chip">OpenStack</span><span class="chip">CKA</span><span class="chip">AZ-900</span></div></div>
+      </div>
+      <div class="card writing">
+        <div class="sh" style="margin:0"><h2 style="font-size:22px">Writing</h2></div>
+        <a href="https://medium.com/@sandeepblue15/agent-roi-is-a-tracing-problem-6a0e735c8b9c" target="_blank" rel="noopener"><b>Agent ROI Is a Tracing Problem</b><small>OpenTelemetry for AI agents</small></a>
+        <a href="https://medium.com/@sandeepblue15/the-end-of-an-era-migrating-from-nginx-ingress-to-gateway-api-with-argo-rollouts-canary-72f1b38649d7" target="_blank" rel="noopener"><b>Migrating from NGINX Ingress to Gateway API</b><small>with Argo Rollouts canary</small></a>
+        <a href="https://medium.com/@sandeepblue15/fine-grained-authorization-in-rag-systems-with-openfga-a-technical-deep-dive-52b5024bf99d" target="_blank" rel="noopener"><b>Fine-grained authorization in RAG with OpenFGA</b><small>ReBAC before the LLM sees data</small></a>
+        <a href="https://medium.com/@sandeepblue15" target="_blank" rel="noopener"><small>All posts on Medium →</small></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="card contact">
+      <div>
+        <div class="eyebrow"><span class="dot"></span>&nbsp; open to conversations</div>
+        <h2 style="margin-top:12px">Hiring for SRE, Platform or DevOps?</h2>
+        <p class="muted">Open to Staff / Principal SRE, Platform and DevOps roles: Bengaluru, remote, or relocation to UAE, Singapore, EU or the UK.</p>
+        <div class="cta" style="margin-top:18px"><a class="btn" href="mailto:sandeepblue15@gmail.com">sandeepblue15@gmail.com</a><a class="btn ghost" href="Sandeep-Singh.pdf" download>Resume ↓</a></div>
+      </div>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/sandeepsingh-sre/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>linkedin.com/in/sandeepsingh-sre</a>
+        <a href="https://github.com/sandy0509187" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>github.com/sandy0509187</a>
+        <a href="https://medium.com/@sandeepblue15" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="7" cy="12" r="5"/><ellipse cx="16.5" cy="12" rx="2.5" ry="5"/><ellipse cx="21.5" cy="12" rx="1" ry="4.5"/></svg>medium.com/@sandeepblue15</a>
+        <a href="tel:+919999036455"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+91 99990 36455</a>
+      </div>
+    </div>
+  </section>
+
+  <footer><span>© 2026 Sandeep Singh · Bengaluru</span><span><span class="dot" style="width:7px;height:7px"></span>&nbsp; last deploy: Dec 2026 · GitHub Pages</span></footer>
 </main>
+
+<script>
+// career timeline: dates from the resume (fractional years)
+const roles=[
+ {id:'r-earlier',n:'RealNetworks',s:2015.17,e:2015.8,c:'#8b95a3'},
+ {id:'r-earlier',n:'Nagarro',s:2015.8,e:2018.2,c:'#5f8a76'},
+ {id:'r-infosys',n:'Infosys',s:2018.25,e:2021.2,c:'#3b8a66'},
+ {id:'r-maveric',n:'Maveric',s:2021.6,e:2022.37,c:'#2a9486'},
+ {id:'r-walmart',n:'Walmart',s:2022.42,e:2024.42,c:'#2b78bd'},
+ {id:'r-grab',n:'Grab',s:2024.42,e:2026.45,c:'#1f9d63'},
+ {id:'r-groupon',n:'Groupon',s:2026.5,e:2026.96,c:'#4f9a17'}];
+const S=2015,E=2027,pct=y=>((y-S)/(E-S))*100;
+const track=document.getElementById('track'),years=document.getElementById('years');
+roles.forEach(r=>{const a=document.createElement('a');a.className='seg';a.href='#'+r.id;a.style.left=pct(r.s)+'%';a.style.width=(pct(r.e)-pct(r.s))+'%';a.style.background=r.c;a.title=r.n;a.setAttribute('aria-label',r.n);a.textContent=(r.e-r.s)>1.2?r.n:'';
+ a.addEventListener('click',()=>{const d=document.getElementById(r.id);if(d&&d.tagName==='DETAILS')d.open=true});track.appendChild(a)});
+[2015,2017,2019,2021,2023,2025,2027].forEach(y=>{const s=document.createElement('span');s.style.left=pct(y)+'%';s.textContent=y===2027?'now':y;years.appendChild(s)});
+
+// terminal
+const out=document.getElementById('out'),inp=document.getElementById('in'),cmds=document.getElementById('cmds');
+const C={
+ 'whoami':`<span class="y">Sandeep Singh</span>
+Lead SRE / Platform Engineer · Bengaluru
+~13 yrs DevOps · 8+ yrs prod Kubernetes · CKA
+now: Lead Platform Engineer, Groupon (team of 6)`,
+ 'kubectl get clusters -A':`<span class="d">CONTEXT       PLATFORM             SCALE</span>
+walmart-wcnp  AKS, GKE, OpenStack  5,000+ clusters
+grab-ml       EKS, multi-region    40+ ML services
+groupon       GKE, US + EU         ~500 services`,
+ 'kubectl top savings':`<span class="d">WHERE    HOW                              SAVED</span>
+Walmart  Cluster Proportional Autoscaler  <span class="g">$10K/day</span>
+Grab     VPA/HPA, Karpenter, spot         <span class="g">30% spend</span>`,
+ 'kubectl get gpu':`<span class="d">ROLE       DETAIL</span>
+training   NVIDIA A100/H100, CUDA (Grab)
+telemetry  DCGM Exporter + Prometheus
+serving    LLMs on vLLM, RAG + OpenFGA
+upstream   KV-cache signal, vLLM/TRT-LLM`,
+ 'git log --upstream':`<span class="y">merged</span> dra-example-driver#317   Dec 2026
+       DRA firstAvailable config fix
+<span class="y">merged</span> model-serving-signals#90 Dec 2026
+       KV-cache utilization signal
+<span class="d">→ <a href="#upstream">see Upstream</a></span>`,
+ 'cat slo.yaml':`<span class="b">slos:</span>      error budgets, burn-rate alerts
+<span class="b">incidents:</span> P0/P1 commander, RCA
+<span class="b">toil:</span>      <span class="g">~62% deflected</span> in 60 days
+<span class="b">dr:</span>        cross-region BCDR (Grab)
+           RPO &lt; 1h for cluster CRDs (Walmart)`,
+ 'cat open-to.txt':`roles:  Staff / Principal SRE,
+        Platform, DevOps
+where:  Bengaluru, remote, UAE,
+        Singapore, EU, UK
+mail:   <a href="mailto:sandeepblue15@gmail.com">sandeepblue15@gmail.com</a>`};
+const order=Object.keys(C);
+const extra={'help':()=>'commands:\n  '+order.join('\n  ')+'\n  resume\n  clear','clear':()=>{out.innerHTML='';return null},'resume':()=>'<a href="Sandeep-Singh.pdf" download>download Sandeep-Singh.pdf</a>'};
+const esc=s=>s.replace(/[<>&"]/g,m=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[m]));
+let busy=false;
+function run(cmd,instant){
+  cmd=cmd.trim(); if(!cmd||busy)return;
+  const line=document.createElement('div');line.innerHTML='<span class="p">$</span> <span class="c"></span>';out.appendChild(line);
+  const c=line.querySelector('.c');
+  const key=cmd.toLowerCase();
+  const hit=order.find(k=>k.toLowerCase()===key);const res=hit?C[hit]:(extra[key]?extra[key]():`command not found: ${esc(cmd)}\ntry <span class="y">help</span>`);
+  const finish=()=>{busy=false;if(res!==null){const o=document.createElement('div');o.innerHTML=res+'\n';out.appendChild(o)}out.scrollTop=out.scrollHeight};
+  if(instant||matchMedia('(prefers-reduced-motion: reduce)').matches){c.textContent=cmd;finish();return}
+  busy=true;let i=0;const t=setInterval(()=>{c.textContent=cmd.slice(0,++i);if(i>=cmd.length){clearInterval(t);finish()}},26);
+}
+order.forEach(k=>{const b=document.createElement('button');b.type='button';b.textContent=k;b.onclick=()=>run(k);cmds.appendChild(b)});
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();run(inp.value,true);inp.value=''});
+out.innerHTML='<span class="d"># click a command, or type help</span>\n';
+run('whoami',true);run('kubectl get clusters -A',true);
+</script>
 </body>
 </html>
